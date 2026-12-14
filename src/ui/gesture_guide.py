@@ -1,7 +1,7 @@
 """Phần "Hướng dẫn" ở bên phải cửa sổ điều khiển. Ba tab:
   Cách dùng (mặc định) | Bộ cử chỉ (4 cử chỉ: Trước / Sau, chấm tròn hoặc phím ← →) | Bộ lọc lệnh (C1–C4).
 Vuốt có 2 khung tự đổi mỗi 0,5 giây; like / dislike là ảnh tĩnh.
-Tranh cử chỉ (src/ui/assets/<cỡ>/*.png) được co giãn mượt, bo góc, lấy hết chỗ trống của trang."""
+"""
 from __future__ import annotations
 
 from pathlib import Path

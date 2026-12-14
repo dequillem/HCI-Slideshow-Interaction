@@ -1,5 +1,4 @@
-"""Live Runtime: vòng lặp thời gian thực camera -> MediaPipe -> Pipeline -> hiển thị.
-Thay cho 05_realtime.py và run_gate_realtime.py của teammate. Cần webcam và quyền camera."""
+"""Live Runtime: vòng lặp thời gian thực camera -> MediaPipe -> Pipeline -> hiển thị. Cần webcam và quyền camera."""
 from __future__ import annotations
 
 import os

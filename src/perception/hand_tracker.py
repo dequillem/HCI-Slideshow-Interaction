@@ -1,8 +1,4 @@
-"""Khối: MediaPipe Hands. Khung hình -> Observation.
-
-LƯU Ý: dùng API cũ mp.solutions.hands (như code của teammate) nên cần mediapipe==0.10.21.
-Nếu chuyển sang HandLandmarker (LIVE_STREAM) thì chỉ cần sửa file này, hợp đồng Observation giữ nguyên.
-"""
+"""Khối: MediaPipe Hands. Khung hình -> Observation."""
 from __future__ import annotations
 
 from typing import Any, Optional

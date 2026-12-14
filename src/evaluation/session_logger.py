@@ -1,5 +1,4 @@
-"""Khối: ghi nhật ký. JSONL: dòng đầu là Config, mỗi dòng sau là một khung (obs + decision).
-Ghi cả landmark thô để Replay chạy lại được với policy khác. (Thay cho gate._log ghi CSV của teammate.)"""
+"""Khối: ghi nhật ký. JSONL: dòng đầu là Config, mỗi dòng sau là một khung (obs + decision)."""
 from __future__ import annotations
 
 import json
