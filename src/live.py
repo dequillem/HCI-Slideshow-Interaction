@@ -15,7 +15,7 @@ from .perception.hand_tracker import HandTracker
 from .pipeline import Pipeline
 from .ui.overlay_ui import OverlayUI
 
-WINDOW = "Gesture slide controller (q de thoat)"
+WINDOW = "Gesture slide controller"
 
 
 class Heartbeat:
@@ -118,7 +118,7 @@ class LiveSession:
                         tracker.draw(frame)
                         self.pipe.overlay.draw(frame)
                         cv2.imshow(WINDOW, frame)
-                        if cv2.waitKey(1) & 0xFF == ord("q"):
+                        if cv2.waitKey(1) & 0xFF == ord("s"):
                             break
                     elif win_open:
                         cv2.destroyWindow(WINDOW)
